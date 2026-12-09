@@ -10,7 +10,7 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 - Benchmark method and run format in `docs/benchmarks/`. Brand assets in `assets/brand/`.
 - `FUNDING.yml`, compute offer and sponsor inquiry forms, a weekly sponsor wall workflow.
 - This repository as the canonical home of the Maatsii MCP connector docs, configs and examples.
-- `server.json` for registry version 1.6.0, pointing the registry at this repository.
+- `server.json` describing the registry entry `com.maatsii/linreg` 1.5.2. It is not published again; the live registry entry still lists the plugin repository.
 
 ## 1.5.2
 
