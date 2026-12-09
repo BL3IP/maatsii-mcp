@@ -1,0 +1,281 @@
+{
+  "note": "Names, titles, input schemas and annotations from the live tools/list. Descriptions are omitted here and written in our own words in docs/tools.md.",
+  "as_of": "2026-12-09",
+  "server_version": "1.5.2",
+  "tools": [
+    {
+      "name": "maatsii_get_chart",
+      "title": "Maatsii Get Chart",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "id_or_ticker"
+        ],
+        "properties": {
+          "id_or_ticker": {
+            "type": "string"
+          },
+          "cb": {
+            "type": "string"
+          },
+          "image_mode": {
+            "type": "string",
+            "enum": [
+              "inline",
+              "url_only",
+              "both"
+            ]
+          },
+          "include_images": {
+            "type": "boolean"
+          }
+        }
+      },
+      "annotations": {
+        "title": "Maatsii Get Chart",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_get_group",
+      "title": "Maatsii Get Group",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "group"
+        ],
+        "properties": {
+          "group": {
+            "type": "string"
+          },
+          "ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "max_images": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "image_mode": {
+            "type": "string",
+            "enum": [
+              "inline",
+              "url_only",
+              "both"
+            ]
+          },
+          "include_images": {
+            "type": "boolean"
+          }
+        }
+      },
+      "annotations": {
+        "title": "Maatsii Get Group",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_chart_map",
+      "title": "Maatsii Chart Map",
+      "inputSchema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "annotations": {
+        "title": "Maatsii Chart Map",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_list_setups",
+      "title": "Maatsii List Setups",
+      "inputSchema": {
+        "type": "object",
+        "required": [],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "FAN",
+              "TICK",
+              "ALL"
+            ]
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "LONG",
+              "SHORT",
+              "ANY"
+            ]
+          },
+          "timeframe": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string",
+            "enum": [
+              "card",
+              "full"
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "title": "Maatsii List Setups",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_match_setup",
+      "title": "Maatsii Match Setup (hint)",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "vision_features"
+        ],
+        "properties": {
+          "vision_features": {
+            "type": "object"
+          },
+          "timeframes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "groups_read": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "max_results": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "annotations": {
+        "title": "Maatsii Match Setup",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_get_setup",
+      "title": "Maatsii Get Setup",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": [
+              "string",
+              "number"
+            ]
+          }
+        }
+      },
+      "annotations": {
+        "title": "Maatsii Get Setup",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_reading_guide",
+      "title": "Maatsii Reading Guide",
+      "inputSchema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "annotations": {
+        "title": "Maatsii Reading Guide",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_analysis_framework",
+      "title": "Maatsii Analysis Framework",
+      "inputSchema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "annotations": {
+        "title": "Maatsii Analysis Framework",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_fan_guide",
+      "title": "Maatsii Fan Guide",
+      "inputSchema": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      },
+      "annotations": {
+        "title": "Maatsii Fan Guide",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_get_concept",
+      "title": "Maatsii Get Concept",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "concept"
+        ],
+        "properties": {
+          "concept": {
+            "type": "string"
+          }
+        }
+      },
+      "annotations": {
+        "title": "Maatsii Get Concept",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    }
+  ]
+}

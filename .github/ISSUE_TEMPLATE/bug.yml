@@ -1,0 +1,19 @@
+name: Bug
+description: A tool returned something wrong
+labels: ["bug"]
+body:
+  - type: input
+    id: tool
+    attributes: {label: Tool name, placeholder: maatsii_get_chart}
+    validations: {required: true}
+  - type: textarea
+    id: input
+    attributes: {label: Input you sent, render: json}
+    validations: {required: true}
+  - type: textarea
+    id: output
+    attributes: {label: What came back, description: Text only. Do not paste setup names or playbook text}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: What you expected}

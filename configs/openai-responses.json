@@ -1,0 +1,10 @@
+{
+  "tools": [
+    {
+      "type": "mcp",
+      "server_url": "https://mcp.maatsii.com/mcp",
+      "server_label": "maatsii",
+      "require_approval": "never"
+    }
+  ]
+}

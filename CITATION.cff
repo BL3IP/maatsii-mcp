@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Maatsii MCP, please cite it."
+title: "Maatsii MCP"
+type: software
+authors:
+  - name: "Maatsii, created by BL3 LLC"
+url: "https://maatsii.com"
+repository-code: "https://github.com/BL3IP/maatsii-mcp"
+license: MIT

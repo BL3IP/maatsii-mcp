@@ -1,0 +1,135 @@
+{
+  "as_of": "2026-12-09",
+  "tools": [
+    {
+      "name": "maatsii_get_chart",
+      "description": "Fetch one live chart by id (c1 to c200) or ticker. Returns the JPEG inline plus metadata: a frame URL with a fresh cache buster, symbol, interval and group.",
+      "required": [
+        "id_or_ticker"
+      ],
+      "annotations": {
+        "title": "Maatsii Get Chart",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_get_group",
+      "description": "Fetch every chart in a group, by group name or alias. Returns each JPEG inline plus one metadata block for the whole group.",
+      "required": [
+        "group"
+      ],
+      "annotations": {
+        "title": "Maatsii Get Group",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_chart_map",
+      "description": "The authoritative map: every chart id with its symbol, interval and group, the group aliases, and which charts are tick charts.",
+      "required": [],
+      "annotations": {
+        "title": "Maatsii Chart Map",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_list_setups",
+      "description": "List the active setups. Filters: type, direction, timeframe, category.",
+      "required": [],
+      "annotations": {
+        "title": "Maatsii List Setups",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_match_setup",
+      "description": "Optional cross check. Compares what the model read on the chart with the setup library and returns candidates, or nothing.",
+      "required": [
+        "vision_features"
+      ],
+      "annotations": {
+        "title": "Maatsii Match Setup",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_get_setup",
+      "description": "Return one setup by id, with its playbook.",
+      "required": [
+        "id"
+      ],
+      "annotations": {
+        "title": "Maatsii Get Setup",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_reading_guide",
+      "description": "How to read a Maatsii chart: header, right axis, last price tag, fan labels.",
+      "required": [],
+      "annotations": {
+        "title": "Maatsii Reading Guide",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_analysis_framework",
+      "description": "The 11 section multi timeframe analysis structure.",
+      "required": [],
+      "annotations": {
+        "title": "Maatsii Analysis Framework",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_fan_guide",
+      "description": "How the linear regression fans work: centerline, rails, labels, confluence, slope.",
+      "required": [],
+      "annotations": {
+        "title": "Maatsii Fan Guide",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "maatsii_get_concept",
+      "description": "Explain one Maatsii concept in a few sentences.",
+      "required": [
+        "concept"
+      ],
+      "annotations": {
+        "title": "Maatsii Get Concept",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Maatsii MCP
+
+> Remote MCP server that gives vision models 200 live annotated market charts. 10 read only tools. No API key.
+
+## Docs
+
+- [README](https://github.com/BL3IP/maatsii-mcp/blob/main/README.md): what it is and how to connect
+- [Quickstart](https://github.com/BL3IP/maatsii-mcp/blob/main/docs/quickstart.md)
+- [Clients](https://github.com/BL3IP/maatsii-mcp/tree/main/docs/clients): per client setup
+- [Tools](https://github.com/BL3IP/maatsii-mcp/blob/main/docs/tools.md)
+- [Chart map](https://github.com/BL3IP/maatsii-mcp/blob/main/docs/chart-map.md)
+
+## Live
+
+- [MCP endpoint](https://mcp.maatsii.com/mcp): streamable HTTP, no auth
+- [Frame API docs](https://api.maatsii.com/llms.txt)

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email
+    url: mailto:hello@maatsii.com
+    about: Private questions and security reports
+  - name: Website
+    url: https://maatsii.com
+    about: What Maatsii is and how to connect

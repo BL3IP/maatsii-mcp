@@ -1,0 +1,32 @@
+name: docs check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dashes, JSON validity and playbook keys
+        run: python scripts/check_dashes.py .
+      - name: Rendered blocks match data
+        run: python scripts/render_all.py --check
+      - name: server.json
+        run: |
+          pip install --quiet jsonschema
+          python scripts/validate_server_json.py
+      - name: Links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --exclude "^https://mcp\.maatsii\.com/mcp$"
+            --exclude "vscode\.dev/redirect"
+            --exclude "cursor\.com/install-mcp"
+            --exclude "localhost"
+            "**/*.md"

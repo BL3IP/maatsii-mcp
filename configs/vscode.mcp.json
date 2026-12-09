@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "maatsii": {
+      "type": "http",
+      "url": "https://mcp.maatsii.com/mcp"
+    }
+  }
+}
