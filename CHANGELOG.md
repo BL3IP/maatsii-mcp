@@ -5,6 +5,7 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 ## Unreleased
 
 ### Added
+- `FUNDING.yml` links to the support section on maatsii.com.
 - Sponsor and cost pages: `SPONSORS.md`, `docs/costs.md`, `docs/infrastructure.md`, `docs/compute-roadmap.md`, `docs/sponsor-tiers.md`, `docs/get-involved.md`, `docs/media-kit.md`.
 - `data/costs.json` with `scripts/render_costs.py`, and a costs check workflow.
 - Benchmark method and run format in `docs/benchmarks/`. Brand assets in `assets/brand/`.
