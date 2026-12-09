@@ -1,0 +1,19 @@
+title: "Compute offer: "
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Offer type
+      options: [Cloud credits, Hardware loan, Hardware gift, CI runners]
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes: {label: Provider, amount and duration}
+    validations: {required: true}
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I agree that results on this compute will be published as measured.
+          required: true

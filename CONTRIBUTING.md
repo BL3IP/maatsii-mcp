@@ -15,4 +15,6 @@ This repo holds docs, client configs and examples for the Maatsii MCP connector.
 - No setup names or playbook text. Names and playbooks are returned by the connector.
 - Add a line under Unreleased in `CHANGELOG.md`.
 
+Other ways to help: [docs/get-involved.md](docs/get-involved.md).
+
 Questions: hello@maatsii.com

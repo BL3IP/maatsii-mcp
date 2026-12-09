@@ -1,0 +1,26 @@
+name: costs check
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "41 14 * * 1"
+  workflow_dispatch:
+
+jobs:
+  costs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rendered cost blocks match data/costs.json, and as_of is recent
+        run: python scripts/render_costs.py --check --max-age 45
+      - name: No owner placeholders
+        run: python scripts/check_placeholders.py
+      - name: FUNDING.yml is valid
+        run: |
+          pip install --quiet jsonschema pyyaml
+          curl -sSfL -o /tmp/funding.schema.json https://www.schemastore.org/github-funding.json
+          python -c "import json, yaml, jsonschema; jsonschema.validate(yaml.safe_load(open('.github/FUNDING.yml')), json.load(open('/tmp/funding.schema.json'))); print('FUNDING.yml valid')"
