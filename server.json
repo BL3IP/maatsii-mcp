@@ -3,7 +3,7 @@
   "name": "com.maatsii/linreg",
   "title": "Maatsii",
   "description": "200 live annotated market charts for vision models. 10 tools, 64 setups. Remote MCP, no API key.",
-  "version": "1.6.0",
+  "version": "1.5.2",
   "websiteUrl": "https://maatsii.com",
   "repository": {
     "url": "https://github.com/BL3IP/maatsii-mcp",
