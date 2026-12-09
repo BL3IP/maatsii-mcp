@@ -29,4 +29,5 @@ jobs:
             --exclude "vscode\.dev/redirect"
             --exclude "cursor\.com/install-mcp"
             --exclude "localhost"
+            --exclude "^https://x\.com/"
             "**/*.md"
