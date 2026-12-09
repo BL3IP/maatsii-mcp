@@ -1,0 +1,23 @@
+name: Sponsor inquiry
+description: A company that wants to sponsor Maatsii
+labels: ["sponsor"]
+body:
+  - type: input
+    id: company
+    attributes: {label: Company}
+    validations: {required: true}
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Tier of interest
+      options: [Company, Lead Company, Compute or hardware donor, Not sure yet]
+    validations: {required: true}
+  - type: dropdown
+    id: contact
+    attributes:
+      label: How should we reach you
+      options: [Reply on this issue, Email from hello@maatsii.com]
+    validations: {required: true}
+  - type: markdown
+    attributes:
+      value: For anything private, email hello@maatsii.com. Tiers are in docs/sponsor-tiers.md.

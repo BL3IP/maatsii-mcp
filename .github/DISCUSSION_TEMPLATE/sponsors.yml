@@ -1,0 +1,9 @@
+title: "Sponsors: "
+body:
+  - type: textarea
+    id: topic
+    attributes: {label: What would you like to discuss}
+    validations: {required: true}
+  - type: markdown
+    attributes:
+      value: This category is for sponsors and people thinking about sponsoring. For anything private, email hello@maatsii.com.

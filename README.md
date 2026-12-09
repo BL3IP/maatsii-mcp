@@ -109,6 +109,16 @@ Rules: always `raw=1`. Always a fresh `cb`. Use chart ids c1 to c200.
 
 [FAQ](docs/faq.md). [Troubleshooting](docs/troubleshooting.md). Email hello@maatsii.com.
 
+## Support
+
+[![Monthly cost](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBL3IP%2Fmaatsii-mcp%2Fmain%2Fdata%2Fcosts.json&query=%24.summary.including_estimated_usd&prefix=%24&label=monthly%20cost&color=0f172a)](docs/costs.md) [![Costs covered](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBL3IP%2Fmaatsii-mcp%2Fmain%2Fdata%2Fcosts.json&query=%24.summary.covered_pct&suffix=%25&label=costs%20covered&color=f97316)](https://github.com/sponsors/BL3IP)
+
+<!-- support:start -->
+Maatsii is free to use. Running it costs $1,448.35 a month including estimated power. Sponsors cover 0%.
+
+[Sponsor on GitHub](https://github.com/sponsors/BL3IP). [What it costs](docs/costs.md). [What more compute unlocks](docs/compute-roadmap.md). [Get involved](docs/get-involved.md). [Sponsors](SPONSORS.md).
+<!-- support:end -->
+
 ## Disclaimer
 
 Not financial advice. Charts are rendered with TradingView. Maatsii is not affiliated with TradingView, Anthropic, OpenAI, xAI, Cursor, Microsoft or AMD.

@@ -5,6 +5,10 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 ## Unreleased
 
 ### Added
+- Sponsor and cost pages: `SPONSORS.md`, `docs/costs.md`, `docs/infrastructure.md`, `docs/compute-roadmap.md`, `docs/sponsor-tiers.md`, `docs/get-involved.md`, `docs/media-kit.md`.
+- `data/costs.json` with `scripts/render_costs.py`, and a costs check workflow.
+- Benchmark method and run format in `docs/benchmarks/`. Brand assets in `assets/brand/`.
+- `FUNDING.yml`, compute offer and sponsor inquiry forms, a weekly sponsor wall workflow.
 - This repository as the canonical home of the Maatsii MCP connector docs, configs and examples.
 - `server.json` for registry version 1.6.0, pointing the registry at this repository.
 

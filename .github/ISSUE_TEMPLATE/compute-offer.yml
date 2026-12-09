@@ -1,0 +1,36 @@
+name: Compute offer
+description: Offer cloud credits, hardware or CI runners
+labels: ["compute-offer"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Offer type
+      options: [Cloud credits, Hardware loan, Hardware gift, CI runners]
+    validations: {required: true}
+  - type: input
+    id: provider
+    attributes: {label: Provider or hardware model}
+    validations: {required: true}
+  - type: input
+    id: amount
+    attributes: {label: Amount or configuration, placeholder: "for example 2,000 USD in credits, or 192 GB RAM"}
+  - type: input
+    id: duration
+    attributes: {label: Duration}
+  - type: dropdown
+    id: contact
+    attributes:
+      label: How should we reach you
+      options: [Reply on this issue, Email from hello@maatsii.com]
+    validations: {required: true}
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I agree that results on this compute will be published as measured.
+          required: true
+  - type: markdown
+    attributes:
+      value: Do not post addresses or account details here. Send anything private to hello@maatsii.com.

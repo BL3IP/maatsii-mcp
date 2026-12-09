@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Maatsii Lemonade benchmark run",
+  "type": "object",
+  "required": [
+    "date",
+    "hardware",
+    "lemonade_version",
+    "model_id",
+    "desks",
+    "workers",
+    "loops",
+    "metrics",
+    "raw_output"
+  ],
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "hardware": {
+      "type": "object",
+      "required": [
+        "cpu",
+        "ram_gb",
+        "os"
+      ],
+      "properties": {
+        "cpu": {
+          "type": "string"
+        },
+        "gpu": {
+          "type": "string"
+        },
+        "npu": {
+          "type": "string"
+        },
+        "ram_gb": {
+          "type": "number"
+        },
+        "os": {
+          "type": "string"
+        }
+      }
+    },
+    "lemonade_version": {
+      "type": "string"
+    },
+    "model_id": {
+      "type": "string"
+    },
+    "desks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "workers": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "loops": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "frames_per_minute",
+        "latency_ms_median",
+        "json_parse_success_pct"
+      ],
+      "properties": {
+        "frames_per_minute": {
+          "type": "number"
+        },
+        "latency_ms_median": {
+          "type": "number"
+        },
+        "latency_ms_p90": {
+          "type": "number"
+        },
+        "json_parse_success_pct": {
+          "type": "number"
+        },
+        "tokens_per_second": {
+          "type": "number"
+        }
+      }
+    },
+    "raw_output": {
+      "type": "string"
+    },
+    "donor": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
