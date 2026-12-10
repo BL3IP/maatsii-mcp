@@ -4,6 +4,10 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 
 ## Unreleased
 
+### Changed
+- OpenAI and xAI examples default to the model ids in each vendor's own remote MCP docs (`gpt-6.2-astra`, `grok-4.7`), checked 2026-12-09.
+- xAI example no longer sends `require_approval`, which the xAI Responses API does not support.
+
 ### Added
 - Gemini CLI and Codex CLI setup guides and config files. Windsurf is left out until its own docs confirm the config format.
 - TypeScript example using the official MCP SDK 1.32.2, checked against the live server.

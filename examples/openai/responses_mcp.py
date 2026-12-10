@@ -1,14 +1,15 @@
 """Use Maatsii as a remote MCP tool in the openai Responses API. Standard library only.
 
 Run: OPENAI_API_KEY=... python3 examples/openai/responses_mcp.py
-Set MODEL to a model your account can use. The default below may not match your account.
+The default model is the flagship in the OpenAI docs on 2026-12-09, the one their remote MCP example uses.
+Set MODEL to use another model your account has.
 """
 import json
 import os
 import urllib.request
 
 API = "https://api.openai.com/v1/responses"
-MODEL = os.environ.get("MODEL", "gpt-5")
+MODEL = os.environ.get("MODEL", "gpt-6.2-astra")
 body = {
     "model": MODEL,
     "input": "List the maatsii tools, then say how many there are.",
