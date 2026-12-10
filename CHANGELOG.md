@@ -5,6 +5,10 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 ## Unreleased
 
 ### Added
+- Gemini CLI and Codex CLI setup guides and config files. Windsurf is left out until its own docs confirm the config format.
+- TypeScript example using the official MCP SDK 1.32.2, checked against the live server.
+- Real tool call transcripts in `examples/transcripts/`, with `scripts/capture_transcripts.py` to refresh them.
+- A live chart image (c5) on the README first screen.
 - `FUNDING.yml` links to the support section on maatsii.com.
 - Sponsor and cost pages: `SPONSORS.md`, `docs/costs.md`, `docs/infrastructure.md`, `docs/compute-roadmap.md`, `docs/sponsor-tiers.md`, `docs/get-involved.md`, `docs/media-kit.md`.
 - `data/costs.json` with `scripts/render_costs.py`, and a costs check workflow.
