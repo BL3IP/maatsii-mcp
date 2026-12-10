@@ -8,6 +8,8 @@ Live market charts your AI can read. 200 annotated charts, 10 tools, no API key.
 
 [![Add to Cursor](https://img.shields.io/badge/Add%20to-Cursor-000000?logo=cursor)](https://cursor.com/install-mcp?name=maatsii&config=eyJ1cmwiOiJodHRwczovL21jcC5tYWF0c2lpLmNvbS9tY3AifQ%3D%3D) [![Install in VS Code](https://img.shields.io/badge/Install%20in-VS%20Code-0098FF?logo=visualstudiocode)](https://vscode.dev/redirect/mcp/install?name=maatsii&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.maatsii.com%2Fmcp%22%7D) [![Install in VS Code Insiders](https://img.shields.io/badge/Install%20in-VS%20Code%20Insiders-24bfa5?logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=maatsii&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.maatsii.com%2Fmcp%22%7D&quality=insiders)
 
+<img src="assets/sample-c5.jpg" width="240" alt="A live Maatsii chart, c5, NQ 1 hour: candles, linear regression fan lines with timeframe labels, and every price on the right axis. Captured 2026-12-09.">
+
 ```bash
 claude mcp add --transport http maatsii https://mcp.maatsii.com/mcp
 ```
@@ -23,6 +25,8 @@ https://mcp.maatsii.com/mcp
 | Cursor | Click the Add to Cursor button in the README, or open Cursor Settings, MCP, Add new server. | [steps](docs/clients/cursor.md) |
 | VS Code | Click Install in VS Code in the README, or run the command below. | [steps](docs/clients/vscode.md) |
 | Claude Code | Run the command below in a terminal. | [steps](docs/clients/claude-code.md) |
+| Gemini CLI | Run `gemini mcp add --transport http --scope user maatsii https://mcp.maatsii.com/mcp`. | [steps](docs/clients/gemini-cli.md) |
+| Codex CLI | Add the `[mcp_servers.maatsii]` block to `~/.codex/config.toml`. | [steps](docs/clients/codex.md) |
 | Claude Desktop | Preferred: Settings, Connectors, Add custom connector, paste the URL, no authentication. | [steps](docs/clients/claude-desktop.md) |
 | Claude on the web | Open Settings, Connectors. | [steps](docs/clients/claude-web.md) |
 | ChatGPT | Open Settings and find the connectors or apps section. | [steps](docs/clients/chatgpt.md) |
